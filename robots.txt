@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://goldo6992-svg.github.io/almajawib-1-/sitemap.xml
